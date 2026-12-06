@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+outputs/
+exports/
+models/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
